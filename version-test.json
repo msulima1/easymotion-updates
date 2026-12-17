@@ -1,14 +1,13 @@
 {
- "wersja": "0.22.1",
+ "wersja": "0.23.0",
  "zmiany": [
-  "One-click updates: this is a test",
-  "The playhead stays where it was when you open the panel"
+  "New: My looks. Right-click a word, open My looks and save its color, gradient, outline, shadow, glow and blur"
  ],
  "pobierz": "",
  "plik": "Install EasyMotion Toolkit 0.21.0 (offline Mac).lua",
  "update": {
-  "plik": "EasyMotion Toolkit 0.22.1 TEST (update).lua",
-  "sha256": "6c18946cb7617bbedc029caa2ca1d47a396e48424087b26e1e2feffd7ec1c3b9",
+  "plik": "EasyMotion Toolkit 0.23.0 TEST (update).lua",
+  "sha256": "8c63ffd408dca037727f6b8691133a91f8d1241ec32cf4f52305e291888d2526",
   "srodowisko": "3b6d92c965ff"
  },
  "wersja_win": "0.22.1",
