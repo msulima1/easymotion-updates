@@ -1,0 +1,26 @@
+{
+ "wersja": "0.22.1",
+ "zmiany": [
+  "One-click updates: this is a test",
+  "The playhead stays where it was when you open the panel"
+ ],
+ "pobierz": "",
+ "plik": "Install EasyMotion Toolkit 0.21.0 (offline Mac).lua",
+ "update": {
+  "plik": "EasyMotion Toolkit 0.22.1 TEST (update).lua",
+  "sha256": "6c18946cb7617bbedc029caa2ca1d47a396e48424087b26e1e2feffd7ec1c3b9",
+  "srodowisko": "3b6d92c965ff"
+ },
+ "wersja_win": "0.22.1",
+ "zmiany_win": [
+  "One-click updates: this is a test",
+  "The playhead stays where it was when you open the panel"
+ ],
+ "pobierz_win": "",
+ "plik_win": "Install EasyMotion Toolkit 0.21.0 (offline Windows).lua",
+ "update_win": {
+  "plik": "EasyMotion Toolkit 0.22.1 TEST (update).lua",
+  "sha256": "6c18946cb7617bbedc029caa2ca1d47a396e48424087b26e1e2feffd7ec1c3b9",
+  "srodowisko": "3b6d92c965ff"
+ }
+}
